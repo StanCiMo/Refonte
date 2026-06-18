@@ -213,12 +213,10 @@
 }
 
 .section-head-title::before {
-  content: '';
-  width: 10px;
-  height: 10px;
-  background: var(--coral);
+  content: '⬢';
+font-size: 18px;
   display: inline-block;
-  transform: rotate(45deg);
+  color: var(--coral);
 }
 
 .section-head-link {
@@ -395,10 +393,13 @@
 }
 
 .cat-cap-vid {
+  background: var(--sand);
+  color: var(--navy);
+}
+.cat-cap-peda {
   background: var(--teal);
   color: var(--navy);
 }
-
 .real-title {
   font-size: 13px;
   font-weight: 900;

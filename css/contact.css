@@ -608,19 +608,17 @@
 }
 
 .pole-contact-list li::before {
-  content: '';
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  flex-shrink: 0;
+  content: '⬢';
+font-size: 18px;
+  display: inline-block;
 }
 
 .pole-contact-block:first-child li::before {
-  background: var(--teal);
+  color: var(--teal);
 }
 
 .pole-contact-block:last-child li::before {
-  background: var(--coral);
+  color: var(--coral);
 }
 
 .pole-deco {
