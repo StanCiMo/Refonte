@@ -186,12 +186,10 @@
 }
 
 .form-section-head::before {
-  content: '';
-  width: 10px;
-  height: 10px;
-  background: var(--coral);
+     content: '⬢';
+font-size: 18px;
   display: inline-block;
-  transform: rotate(45deg);
+  color: var(--white);
 }
 
 .form-body {
@@ -411,12 +409,10 @@
 }
 
 .sidebar-label::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  background: var(--coral);
-  transform: rotate(45deg);
+    content: '⬢';
+font-size: 18px;
   display: inline-block;
+  color: var(--coral);
 }
 
 .sidebar-val {
@@ -608,7 +604,7 @@
 }
 
 .pole-contact-list li::before {
-  content: '⬢';
+  content: '⬡';
 font-size: 18px;
   display: inline-block;
 }
